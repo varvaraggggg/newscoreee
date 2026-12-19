@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NewScore - прототип бота</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="phone" aria-label="Чат с ботом NewScore">
+      <header>
+        <button class="icon" id="back" aria-label="Назад" title="Назад">‹</button>
+        <div class="avatar" aria-hidden="true"><img src="images/newscore.svg" alt="" /></div>
+        <div>
+          <strong>NewScore</strong>
+          <div id="status">бот</div>
+        </div>
+      </header>
+      <section id="chat" class="chat" aria-label="Сообщения чата" aria-live="polite"></section>
+      <footer>
+        <div class="command-panel" id="commands" hidden></div>
+        <form class="compose" id="compose">
+          <button
+            class="menu"
+            type="button"
+            id="menu"
+            aria-expanded="false"
+            aria-controls="commands"
+          >
+            Меню
+          </button>
+          <input
+            type="text"
+            id="message"
+            aria-label="Сообщение или команда"
+            placeholder="Сообщение"
+            autocomplete="off"
+          />
+          <button type="button" class="icon send" id="send" aria-label="Отправить">
+            <img src="images/send.svg" alt="" />
+          </button>
+        </form>
+      </footer>
+    </main>
+    <aside>
+      <button type="button" class="start-btn" data-action="welcome" data-id="0">Запустить</button>
+    </aside>
+    <script src="js/app.js"></script>
+  </body>
+</html>
